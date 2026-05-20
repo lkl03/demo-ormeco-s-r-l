@@ -1,2 +1,7 @@
-# demo-ormeco-s-r-l
-Demo web para ORMECO S.R.L. — diseñada por eterlab.
+# ORMECO S.R.L.
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
